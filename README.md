@@ -13,7 +13,7 @@ Everything runs locally. No external API calls, no data leaves your machine.
 
 ## `/ua` — current session
 
-![ua screenshot](docs/ua.png)
+![ua screenshot](ua.png)
 
 For each prompt in your session, `/ua` shows:
 
@@ -40,7 +40,7 @@ The bottom panels add:
 
 ## `/ua-history` — across sessions
 
-![ua-history screenshot](docs/ua-history.png)
+![ua-history screenshot](ua-history.png)
 
 After running `/ua` enough times to accumulate history, `/ua-history` shows:
 
